@@ -1,16 +1,13 @@
-## Hi there 👋
+# Muhammad Abdullah Amjad
 
-<!--
-**mabdullahamjad/mabdullahamjad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a BS Computer Games Development student at Air University. I build games and interactive tools with Unreal Engine, C++, and TypeScript, and explore graphic design and brand identity.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Echo Echo](https://github.com/mabdullahamjad/echo-echo) — a C++ ASCII raycasting maze game.
+- [Rahnuma](https://github.com/mabdullahamjad/Rahnuma) — an AI-powered transit planner for Islamabad and Rawalpindi.
+- [Wicked Chocolates](https://www.behance.net/gallery/260644127/Wicked-Chocolates-Brand-Identity-Packaging) — a chocolate brand identity and packaging course project.
+
+## Find me elsewhere
+
+[LinkedIn](https://www.linkedin.com/in/mabdullah-amjad/) · [Behance](https://www.behance.net/abdullahamjad15)
