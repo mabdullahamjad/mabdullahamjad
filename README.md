@@ -4,10 +4,11 @@ I’m a BS Computer Games Development student at Air University. I build games a
 
 ## Selected projects
 
+- [The Monad](https://mabdullahamjad.itch.io/the-monad) — a short, surreal first-person platformer built in Unreal Engine 5. [Watch gameplay](https://www.linkedin.com/feed/update/urn:li:activity:7419807555406843905/).
 - [Echo Echo](https://github.com/mabdullahamjad/echo-echo) — a C++ ASCII raycasting maze game.
 - [Rahnuma](https://github.com/mabdullahamjad/Rahnuma) — an AI-powered transit planner for Islamabad and Rawalpindi.
-- [Wicked Chocolates](https://www.behance.net/gallery/260644127/Wicked-Chocolates-Brand-Identity-Packaging) — a chocolate brand identity and packaging course project.
+- [Wicked Chocolates](https://www.behance.net/gallery/260644127/Wicked-Chocolates-Brand-Identity-Packaging-Design) — a chocolate brand identity and packaging course project.
 
 ## Find me elsewhere
 
-[LinkedIn](https://www.linkedin.com/in/mabdullah-amjad/) · [Behance](https://www.behance.net/abdullahamjad15)
+[LinkedIn](https://www.linkedin.com/in/mabdullah-amjad/) · [itch.io](https://mabdullahamjad.itch.io/) · [Behance](https://www.behance.net/mabdullahamjad)
