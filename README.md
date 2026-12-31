@@ -11,4 +11,10 @@ I’m a BS Computer Games Development student at Air University. I build games a
 
 ## Find me elsewhere
 
-[LinkedIn](https://www.linkedin.com/in/mabdullah-amjad/) · [itch.io](https://mabdullahamjad.itch.io/) · [Behance](https://www.behance.net/mabdullahamjad)
+<p align="center">
+  <a href="https://mabdullahamjad.github.io/" rel="me">Full Portfolio &amp; Technical Art ↗</a><br>
+  <a href="https://mabdullahamjad.itch.io/" rel="me">Itch.io</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.curseforge.com/members/mabdullahamjad/projects" rel="me">CurseForge</a> &nbsp;·&nbsp;
+  <a href="https://www.behance.net/mabdullahamjad" rel="me">Behance</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/mabdullah-amjad/" rel="me">LinkedIn</a>
+</p>
