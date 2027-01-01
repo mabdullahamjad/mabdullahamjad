@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://mabdullahamjad.github.io/">
-    <img src="terminal.gif" alt="Terminal introducing Muhammad Abdullah Amjad, game dev student at Air University. Skills: Unreal, C++, graphics, design." width="840">
+    <img src="terminal.gif" alt="Terminal introducing Muhammad Abdullah Amjad, game dev student at Air University. Skills: Unreal, C++, graphics, design." width="640">
   </a>
 </p>
 
